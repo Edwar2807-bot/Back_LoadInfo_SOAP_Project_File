@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Back_LoadInfo_WCF_Project_File")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+76deedecc8706b9b673839eb47368796ccc7917c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Back_LoadInfo_WCF_Project_File")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Back_LoadInfo_WCF_Project_File")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
